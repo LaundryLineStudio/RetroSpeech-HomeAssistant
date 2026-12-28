@@ -1,0 +1,14 @@
+{
+  "domain": "retro_speech",
+  "name": "Retro Speech",
+  "codeowners": ["@LaundryLineStudio"],
+  "config_flow": true,
+  "dependencies": ["tts"],
+  "documentation": "https://github.com/LaundryLineStudio/RetroSpeech-HomeAssistant",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/LaundryLineStudio/RetroSpeech-HomeAssistant/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

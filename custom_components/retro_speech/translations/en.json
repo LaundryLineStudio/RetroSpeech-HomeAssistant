@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Retro Speech",
+        "description": "Early-90s British character voices, made on this machine.",
+        "data": {
+          "voice": "Default voice",
+          "speed": "Speed",
+          "pitch": "Pitch",
+          "pronunciations": "Pronunciations"
+        },
+        "data_description": {
+          "voice": "Used when an assistant or action doesn't choose a voice.",
+          "pronunciations": "One per line. Respell the word, such as \"Siobhan = shivawn\", or give phonemes in capitals, such as \"Grimsby = G R 'IH M Z B IY\"."
+        }
+      }
+    },
+    "error": {
+      "bad_pronunciation": "This line can't be understood: {line}"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Retro Speech",
+        "data": {
+          "voice": "Default voice",
+          "speed": "Speed",
+          "pitch": "Pitch",
+          "pronunciations": "Pronunciations"
+        },
+        "data_description": {
+          "voice": "Used when an assistant or action doesn't choose a voice.",
+          "pronunciations": "One per line. Respell the word, such as \"Siobhan = shivawn\", or give phonemes in capitals, such as \"Grimsby = G R 'IH M Z B IY\"."
+        }
+      }
+    },
+    "error": {
+      "bad_pronunciation": "This line can't be understood: {line}"
+    }
+  }
+}
